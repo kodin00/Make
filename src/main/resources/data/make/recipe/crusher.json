@@ -1,0 +1,7 @@
+{
+  "type":"minecraft:crafting_shaped",
+  "category":"redstone",
+  "pattern":["IPI","CSC","IRI"],
+  "key":{"I":"minecraft:iron_ingot","P":"minecraft:piston","C":"minecraft:copper_ingot","S":"minecraft:stonecutter","R":"minecraft:redstone"},
+  "result":{"id":"make:crusher","count":1}
+}

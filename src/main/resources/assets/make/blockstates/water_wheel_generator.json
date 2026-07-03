@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "lit=false,waterlogged=false": {"model": "make:block/water_wheel_generator"},
+    "lit=false,waterlogged=true": {"model": "make:block/water_wheel_generator"},
+    "lit=true,waterlogged=false": {"model": "make:block/water_wheel_generator_active"},
+    "lit=true,waterlogged=true": {"model": "make:block/water_wheel_generator_active"}
+  }
+}

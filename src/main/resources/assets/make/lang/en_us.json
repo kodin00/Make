@@ -1,0 +1,19 @@
+{
+  "block.make.water_wheel_generator": "Water Wheel Generator",
+  "block.make.energy_cable": "Energy Cable",
+  "block.make.battery": "Battery",
+  "block.make.electric_furnace": "Electric Furnace",
+  "block.make.crusher": "Crusher",
+  "block.make.block_drill": "Block Drill",
+  "block.make.drill_shaft": "Drill Shaft",
+  "item.make.powered_drill": "Powered Drill",
+  "itemGroup.make": "Make",
+  "container.make.water_wheel_generator": "Water Wheel Generator",
+  "container.make.battery": "Battery",
+  "container.make.electric_furnace": "Electric Furnace",
+  "container.make.crusher": "Crusher",
+  "container.make.block_drill": "Block Drill Storage",
+  "tooltip.make.energy": "%s / %s E",
+  "tooltip.make.drill": "Mines a 3x3 area; uses 50 E per block",
+  "message.make.energy": "%s / %s E"
+}

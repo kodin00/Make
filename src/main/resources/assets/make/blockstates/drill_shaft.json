@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "head=false": {"model":"make:block/drill_shaft"},
+    "head=true": {"model":"make:block/drill_head"}
+  }
+}

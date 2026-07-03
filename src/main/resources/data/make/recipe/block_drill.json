@@ -1,0 +1,14 @@
+{
+  "type":"minecraft:crafting_shaped",
+  "category":"redstone",
+  "pattern":["IPI","CBC","RDR"],
+  "key":{
+    "I":"minecraft:iron_ingot",
+    "P":"minecraft:piston",
+    "C":"minecraft:copper_ingot",
+    "B":"minecraft:barrel",
+    "R":"minecraft:redstone",
+    "D":"minecraft:diamond_pickaxe"
+  },
+  "result":{"id":"make:block_drill","count":1}
+}

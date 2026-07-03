@@ -1,0 +1,7 @@
+{
+  "type":"minecraft:crafting_shaped",
+  "category":"redstone",
+  "pattern":["PPP","CIC"," R "],
+  "key":{"P":"#minecraft:planks","C":"minecraft:copper_ingot","I":"minecraft:iron_ingot","R":"minecraft:redstone"},
+  "result":{"id":"make:water_wheel_generator","count":1}
+}

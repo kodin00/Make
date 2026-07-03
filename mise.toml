@@ -1,0 +1,32 @@
+min_version = "2026.6.14"
+
+[tools]
+java = "25.0.2"
+
+[tasks.build]
+description = "Compile, test, and build the production mod JAR"
+run = "./gradlew build"
+
+[tasks.test]
+description = "Run unit tests"
+run = "./gradlew test"
+
+[tasks.client-test]
+description = "Run the Fabric client game tests"
+run = "./gradlew runClientGameTest"
+
+[tasks.run-client]
+description = "Launch a development Minecraft client"
+run = "./gradlew runClient"
+
+[tasks.run-server]
+description = "Launch a development Minecraft server"
+run = "./gradlew runServer"
+
+[tasks.datagen]
+description = "Generate mod data and resources"
+run = "./gradlew runDatagen"
+
+[tasks.clean]
+description = "Remove Gradle build output"
+run = "./gradlew clean"

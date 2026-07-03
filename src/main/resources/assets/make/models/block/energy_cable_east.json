@@ -1,0 +1,7 @@
+{
+  "textures":{"cable":"make:block/energy_cable","particle":"#cable"},
+  "elements":[{"from":[11,5,5],"to":[16,11,11],"faces":{
+    "down":{"texture":"#cable"},"up":{"texture":"#cable"},"north":{"texture":"#cable"},
+    "south":{"texture":"#cable"},"east":{"texture":"#cable"}
+  }}]
+}

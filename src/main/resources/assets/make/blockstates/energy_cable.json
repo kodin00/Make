@@ -1,0 +1,18 @@
+{
+  "multipart": [
+    {"when":{"powered":"false"},"apply":{"model":"make:block/energy_cable_core"}},
+    {"when":{"powered":"true"},"apply":{"model":"make:block/energy_cable_core_powered"}},
+    {"when":{"down":"true","powered":"false"},"apply":{"model":"make:block/energy_cable_down"}},
+    {"when":{"down":"true","powered":"true"},"apply":{"model":"make:block/energy_cable_down_powered"}},
+    {"when":{"up":"true","powered":"false"},"apply":{"model":"make:block/energy_cable_up"}},
+    {"when":{"up":"true","powered":"true"},"apply":{"model":"make:block/energy_cable_up_powered"}},
+    {"when":{"north":"true","powered":"false"},"apply":{"model":"make:block/energy_cable_north"}},
+    {"when":{"north":"true","powered":"true"},"apply":{"model":"make:block/energy_cable_north_powered"}},
+    {"when":{"south":"true","powered":"false"},"apply":{"model":"make:block/energy_cable_south"}},
+    {"when":{"south":"true","powered":"true"},"apply":{"model":"make:block/energy_cable_south_powered"}},
+    {"when":{"west":"true","powered":"false"},"apply":{"model":"make:block/energy_cable_west"}},
+    {"when":{"west":"true","powered":"true"},"apply":{"model":"make:block/energy_cable_west_powered"}},
+    {"when":{"east":"true","powered":"false"},"apply":{"model":"make:block/energy_cable_east"}},
+    {"when":{"east":"true","powered":"true"},"apply":{"model":"make:block/energy_cable_east_powered"}}
+  ]
+}

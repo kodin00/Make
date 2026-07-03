@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "make-gametest",
+  "version": "0.1.0",
+  "name": "Make Game Tests",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": ["dev.kodin.make.gametest.MakeGameTests"],
+    "fabric-client-gametest": ["dev.kodin.make.gametest.MakeClientGameTest"]
+  },
+  "depends": {
+    "make": "*",
+    "fabric-gametest-api-v1": "*"
+  }
+}

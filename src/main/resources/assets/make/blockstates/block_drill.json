@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "lit=false": {"model":"make:block/block_drill"},
+    "lit=true": {"model":"make:block/block_drill_active"}
+  }
+}
